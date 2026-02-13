@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+
+# Envs
+.venv/
+.env/
+*.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# MLflow local artifacts
+mlruns/
+mlflow.db
+mlflow_artifacts/
+
+# Data (DVC will manage)
+data/raw/
+data/processed/
+
+# Logs
+*.log
