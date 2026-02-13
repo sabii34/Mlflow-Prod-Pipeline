@@ -1,0 +1,12 @@
+data:
+  path: "data/raw/dataset.csv"
+  target: "target" # change this to your target column name
+
+train:
+  test_size: 0.2
+  random_state: 42
+
+model:
+  type: "random_forest"
+  n_estimators: 300
+  max_depth: 12
